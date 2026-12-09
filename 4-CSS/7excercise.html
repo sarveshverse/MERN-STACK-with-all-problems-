@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sneaker Store</title>
+    <style>
+        /* 1. CSS Variables */
+        :root {
+            --primary-color: black;
+            --secondary-color: rgb(23, 83, 133);
+            --bg-color: rgb(228, 77, 210);
+        }
+
+        /* 7. Apply box-sizing: border-box to all elements */
+        * {
+            box-sizing: border-box;
+        }
+
+        /* 2. Element selectors */
+        body {
+            margin: 0;
+            font-family::Verdana, Geneva,Tahoma;
+            background-color: var(--bg-color);
+        }
+
+        h1 {
+            font-size: 2.5rem; /* 4. rem for headings */
+        }
+
+        h2 {
+            font-size: 1.8rem; /* 4. rem for headings */
+        }
+
+        h3 {
+            font-size: 1.3rem; /* 4. rem for headings */
+        }
+
+        h4 {
+            font-size: 1.1rem; /* 4. rem for headings */
+            color: var(--secondary-color);
+        }
+
+        button {
+            background-color: var(--secondary-color);
+            color: white;
+            border: none;
+            padding: 10px 20px; /* 5. px for padding */
+            cursor: pointer;
+        }
+
+        /* 2. Class & ID selectors */
+        .navbar {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 15px 20px; /* 5. px for padding */
+        }
+
+        #logo {
+            display: inline-block;
+            margin: 0;
+            margin-right: 30px;
+        }
+
+        /* 8. inline-block for horizontal navigation links */
+        .nav-links {
+            display: inline-block;
+        }
+
+        .nav-links a {
+            display: inline-block;
+            color: white;
+            text-decoration: none;
+            margin-right: 15px;
+        }
+
+        /* 9. block for full width & 10. vh for hero minimum height */
+        .hero {
+            display: block;
+            width: 100%;
+            min-height: 50vh;
+            background-color: white;
+            text-align: center;
+            padding: 60px 20px; /* 5. px for padding */
+            border-bottom: 2px solid var(--primary-color); /* 5. px for borders */
+        }
+
+        /* 3. Main content width using % & 9. block */
+        .products {
+            display: block;
+            width: 80%;
+            margin: 20px auto;
+            text-align: center;
+        }
+
+        /* 6. Box model (margin, border, padding) for product cards */
+        .product-card {
+            display: inline-block;
+            width: 250px;
+            background-color: white;
+            border: 2px solid var(--primary-color); /* 5. px for borders */
+            padding: 15px; /* 5. px for padding */
+            margin: 10px;
+            text-align: left;
+        }
+
+        /* 9. block for full available width inside the card */
+        .product-image {
+            display: block;
+            width: 100%;
+            height: 150px;
+            background-color: var(--bg-color);
+            border: 1px solid gray; /* 5. px for borders */
+            padding: 10px; /* 5. px for padding */
+            text-align: center;
+            line-height: 130px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <h2 id="logo">SOLESPACE</h2>
+
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#">Collection</a>
+            <a href="#">About</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <p>NEW COLLECTION 2026</p>
+        <h1>Step Into Your Style</h1>
+        <p>Discover sneakers designed for everyday comfort.</p>
+        <button>Explore Collection</button>
+    </section>
+
+    <section class="products">
+
+        <h2>Featured Sneakers</h2>
+
+        <div class="product-card">
+            <div class="product-image">Image 1</div>
+            <h3>Air Runner</h3>
+            <p>Lightweight everyday sneakers.</p>
+            <h4>₹3,499</h4>
+        </div>
+
+        <div class="product-card">
+            <div class="product-image">Image 2</div>
+            <h3>Street Classic</h3>
+            <p>Designed for everyday streetwear.</p>
+            <h4>₹4,299</h4>
+        </div>
+
+        <div class="product-card">
+            <div class="product-image">Image 3</div>
+            <h3>Urban Flex</h3>
+            <p>Comfortable sneakers for daily use.</p>
+            <h4>₹2,999</h4>
+        </div>
+
+    </section>
+
+</body>
+</html>

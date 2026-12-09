@@ -1,0 +1,26 @@
+Commands	                         (What it does)
+
+git add        Add file contents to the index
+git mv         Move or rename a file, a directory, or a symlink
+git restore    Restore working tree files
+git rm         Remove files from the working tree and from the index
+fetch          Download objects and refs from another repository
+pull           Fetch from and integrate with another repository or a local branch
+push           Update remote refs along with associated objects
+
+git init	                          Start a Git repository in the current folder.
+git clone <url>	                      Copy an existing repository to your computer.
+git status	                          See which files are changed, staged, or untracked.
+git diff	                          Review unstaged changes to tracked files.
+git add <file>	                      Stage a file’s changes for the next commit.
+git diff --staged	                  Review exactly what’s staged for the next commit.
+git commit -m "Describe the change"	  Save the staged changes as a local commit.
+git log --oneline	                    View a compact commit history.
+
+git stash                             
+
+git branch                            in which branch are you  how many branches are there
+git branch branch1                    create new branch (here like branch1)
+git switch branch2                    switch to branch 2
+git checkout -b "branch4"             create a new branch and present in that branch      
+git push origin branch3               
