@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.dashboard {
+  display: grid;
+
+  grid-template-columns: 220px minmax(0, 1fr);
+
+  grid-template-rows: 70px 1fr 50px;
+
+  grid-template-areas:
+    "header header"
+    "sidebar main"
+    "footer footer";
+
+  min-height: 100vh;
+  gap: 10px;
+  padding: 10px;
+}
+
+.header {
+  grid-area: header;
+  background-color: #dbeafe;
+  padding: 20px;
+}
+
+.sidebar {
+  grid-area: sidebar;
+  background-color: #dcfce7;
+  padding: 20px;
+}
+
+.main {
+  grid-area: main;
+  background-color: #f3f4f6;
+  padding: 20px;
+  min-width: 0;
+}
+
+.footer {
+  grid-area: footer;
+  background-color: #fce7f3;
+  padding: 15px;
+}
+
+.cards {
+  display: grid;
+
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(180px, 1fr)
+  );
+
+  gap: 15px;
+}
+
+.card {
+  background-color: white;
+  padding: 25px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+    
+</style>
+
+<body>
+    <div class="dashboard">
+  <header class="header">
+    My Dashboard
+  </header>
+
+  <aside class="sidebar">
+    <h3>Menu</h3>
+    <p>Home</p>
+    <p>Analytics</p>
+    <p>Settings</p>
+  </aside>
+
+  <main class="main">
+    <h2>Overview</h2>
+
+    <div class="cards">
+      <div class="card">Total Users</div>
+      <div class="card">Total Sales</div>
+      <div class="card">Revenue</div>
+      <div class="card">Orders</div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    Dashboard Footer
+  </footer>
+</div>
+    
+</body>
+</html>

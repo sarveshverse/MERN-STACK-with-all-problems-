@@ -29,3 +29,40 @@
 //         }
 //     }
 // }
+
+// for (let i=0;i<=9;i++) {       // 
+//     for(let j=1;j<=8;j++){     //
+//         console.log(i,j);    
+//     }
+// }
+
+// const size = 5;
+
+// for (let row = 1; row <= size; row++) {
+//   let line = "";
+
+//   for (let col = 1; col <= size; col++) {
+//     if (row === 1 || row === size || col === 1 || col === size) {
+//       line += "* ";
+//     } else {
+//       line += "  ";
+//     }
+//   }
+//   console.log(line);
+// }
+
+const n=5;
+
+for(let r=1;r<=n;r++){
+    let line="";
+
+    for(let c=1;c<=n;c++){
+        if( r===1 || r===5 || c===1 ||c===n){
+            line+="* ";
+
+        } else{
+            line+="  ";
+        }
+    }
+    console.log(line);
+}
