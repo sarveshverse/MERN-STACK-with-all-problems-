@@ -22,3 +22,10 @@
 const arr=[10,20,30];
 const doubled = arr.map ((value) => value*2);
 console.log(doubled);
+
+// filter selects values; map transforms the selected values.
+const selected = arr.filter(value => value >= 20);
+const doubledSelected = selected.map(value => value * 2);
+console.log(selected); // [20, 30]
+console.log(doubledSelected); // [40, 60]
+console.log(arr); // [10, 20, 30] (original unchanged)
