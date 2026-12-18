@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Product Discount Badge</title>
+    <style>
+        .product-card {
+            width: 300px;
+            padding: 15px;
+            border: 5px solid #ddd;
+            border-radius: 20px;
+
+            /* Parent positioning */
+            position: relative;
+        }
+
+        .product-card img {
+            width: 100%;
+            border-radius: 18px;
+        }
+
+        .discount {
+            background: crimson;
+            color: white;
+            padding: 8px 12px;
+            border-radius: 12px;
+            font-weight: bold;
+
+            /* Badge positioning */
+            position: absolute;
+            top: 25px;
+            left: 25px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="product-card">
+
+        <span class="discount">30% OFF</span>
+
+        <img src="https://placehold.co/300x200"
+             alt="Product">
+
+        <h2>Running Shoes</h2>
+        <p>Price: ₹2,499</p>
+
+    </div>
+
+</body>
+</html>

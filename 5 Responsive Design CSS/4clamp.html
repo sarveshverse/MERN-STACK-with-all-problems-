@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Gradient Hero Section</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        .hero {
+            min-height: 450px;
+            padding: 80px;
+            color: white;
+            position: relative;
+            overflow: hidden;
+
+            /* 3-color linear gradient at a 135-degree diagonal angle */
+            background: linear-gradient(135deg, #1a1a2e, #16213e, #0f3460);
+        }
+
+        .hero h1 {
+            font-size: 40px;
+            margin-top: 0;
+        }
+
+        .hero p {
+            font-size: 18px;
+            max-width: 500px;
+            line-height: 1.5;
+            margin-bottom: 25px;
+        }
+
+        .hero button {
+            padding: 15px 30px;
+            border: none;
+            border-radius: 5px;
+            background-color: white;
+            color: #1a1a2e;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .circle {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            margin-top: 30px;
+
+            /* Radial gradient glowing from center outward */
+            background: radial-gradient(circle, #ff6b6b, #ee5253, transparent 70%);
+        }
+    </style>
+</head>
+<body>
+
+    <section class="hero">
+
+        <h1>Build Something Amazing</h1>
+
+        <p>
+            Discover new possibilities with modern web development.
+        </p>
+
+        <button>Get Started</button>
+
+        <div class="circle"></div>
+
+    </section>
+
+</body>
+</html>
