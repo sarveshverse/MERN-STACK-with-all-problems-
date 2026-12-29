@@ -3,7 +3,8 @@
 A repository documenting my journey in MERN Stack development and Data Structures & Algorithms.
 
 ## Technologies
-- HTML, CSS & JavaScript
+- HTML, CSS  &  JavaScript ES6+
+- BootStrap, Tailwind
 - React.js
 - Node.js & Express.js
 - MongoDB
